@@ -1,0 +1,145 @@
+
+```html
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#315b40">
+<title>My 2027</title>
+<style>
+  body {
+    margin: 0;
+    background: #f7f0df;
+    color: #402b25;
+    font: 16px/1.5 -apple-system, sans-serif;
+  }
+  header {
+    background: #315b40;
+    color: #fff9e9;
+    padding: 28px 20px;
+    border-bottom: 8px solid #d8aaa5;
+  }
+  h1, h2 { font-family: Georgia, serif; }
+  h1 { font-size: 48px; margin: 0; }
+  h2 { margin-top: 0; }
+  main { max-width: 700px; margin: auto; padding: 16px; }
+  section {
+    background: #fffaf0;
+    border: 1px solid #cdbda7;
+    padding: 18px;
+    margin-bottom: 16px;
+  }
+  label { display: block; font-weight: bold; margin-top: 16px; }
+  textarea {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 90px;
+    margin-top: 6px;
+    padding: 10px;
+    border: 1px solid #9d8c7b;
+    border-radius: 4px;
+    background: white;
+    font: inherit;
+  }
+  .small { font-size: 14px; }
+  .tag { color: #315b40; font-weight: bold; }
+  li { margin-bottom: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <div>YOUR LIFE, BEAUTIFULLY DESIGNED 🐅</div>
+  <h1>My 2027</h1>
+  <div>Money green dreams &amp; everyday plans.</div>
+</header>
+
+<main>
+  <section>
+    <h2>Welcome, you 🐈</h2>
+    <p>Your space for building financial stability, advancing your career, creating a home for your family, and growing your café dream.</p>
+    <p class="tag">Birthday: September 7 🎂</p>
+    <p id="status" class="small">Checking storage…</p>
+  </section>
+
+  <section>
+    <h2>My dashboard</h2>
+    <p class="small">Type in any box. Your notes save automatically on this device.</p>
+
+    <label for="today">Today’s priorities</label>
+    <textarea id="today" placeholder="What matters most today?"></textarea>
+
+    <label for="finance">Finances</label>
+    <textarea id="finance" placeholder="Bills, budget, savings, or debt notes"></textarea>
+
+    <label for="family">Motherhood &amp; home</label>
+    <textarea id="family" placeholder="Family plans, school dates, and home goals"></textarea>
+
+    <label for="business">My café dream</label>
+    <textarea id="business" placeholder="Ideas for your café or dessert business"></textarea>
+
+    <label for="faith">Faith &amp; gratitude</label>
+    <textarea id="faith" placeholder="Prayer, Bible reading, or gratitude"></textarea>
+
+    <label for="wellness">Health &amp; personal growth</label>
+    <textarea id="wellness" placeholder="Habits, movement, reading, or reflections"></textarea>
+
+    <label for="travel">Travel wishlist</label>
+    <textarea id="travel" placeholder="Where would you love to go?"></textarea>
+  </section>
+
+  <section>
+    <h2>Spring 2027 classes 📚</h2>
+    <ul>
+      <li><b>MAN 2582</b><br>Jan 11–Mar 2 · Mondays, 4:00–5:45 PM · Online</li>
+      <li><b>MGF 1130</b><br>Jan 11–May 4 · Tuesdays, 5:30–8:00 PM · In person</li>
+      <li><b>MAN 2021</b><br>Feb 1–May 4 · Self-paced / TBD · Online</li>
+      <li><b>MNA 2216</b><br>Mar 8–May 4 · Self-paced / TBD · Online</li>
+      <li><b>MUL 2010</b><br>Mar 8–May 4 · Self-paced / TBD · Online</li>
+    </ul>
+    <label for="assignments">Assignment notes</label>
+    <textarea id="assignments" placeholder="Class, assignment, and due date"></textarea>
+  </section>
+
+  <section>
+    <h2>A little reminder ✨</h2>
+    <p>Progress can be gentle and still be powerful.</p>
+  </section>
+</main>
+
+<script>
+  const fields = document.querySelectorAll("textarea");
+  const status = document.getElementById("status");
+
+  try {
+    fields.forEach(field => {
+      const key = "my2027-" + field.id;
+      field.value = localStorage.getItem(key) || "";
+      field.addEventListener("input", () => {
+        try {
+          localStorage.setItem(key, field.value);
+          status.textContent = "Saved on this device.";
+        } catch (error) {
+          status.textContent = "Could not save. Your latest changes may be lost.";
+        }
+      });
+    });
+    status.textContent = "Notes are stored on this device.";
+  } catch (error) {
+    status.textContent = "Storage is unavailable. Notes may not be saved.";
+  }
+</script>
+</body>
+</html>
+```
+
+5. Tap **Commit changes**, then confirm.
+
+### Open your app
+
+Go back to **Settings → Pages**. When GitHub shows your site’s link, tap it. It might take a few minutes to appear or update. If you see an older page, refresh it.
+
+This starter includes your schedule and editable notes. **It doesn’t yet have** the full budget, progress rings, calendar, private account, cloud sync, or other requested features. Notes are stored locally, so clearing browser data can erase them; they aren’t password-protected.
+
+Tell me when you can see **My 2027** on the website, and we’ll take the next step together.
