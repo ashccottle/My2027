@@ -1,4 +1,4 @@
-
+```html
 <!doctype html>
 <html lang="en">
 <head>
@@ -131,14 +131,3 @@
 </script>
 </body>
 </html>
-```
-
-5. Tap **Commit changes**, then confirm.
-
-### Open your app
-
-Go back to **Settings → Pages**. When GitHub shows your site’s link, tap it. It might take a few minutes to appear or update. If you see an older page, refresh it.
-
-This starter includes your schedule and editable notes. **It doesn’t yet have** the full budget, progress rings, calendar, private account, cloud sync, or other requested features. Notes are stored locally, so clearing browser data can erase them; they aren’t password-protected.
-
-Tell me when you can see **My 2027** on the website, and we’ll take the next step together.
